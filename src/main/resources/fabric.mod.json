@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "phonechat",
+  "version": "${version}",
+  "name": "Phone Chat",
+  "description": "Игровой чат в виде экрана телефона",
+  "environment": "client",
+  "entrypoints": { "client": ["ru.phonechat.PhoneChatClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
